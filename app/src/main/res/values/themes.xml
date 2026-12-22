@@ -1,3 +1,5 @@
 <resources>
-    <style name="Theme.MuzioClone" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.MuzioClone" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E0E14</item>
+    </style>
 </resources>

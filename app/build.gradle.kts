@@ -16,9 +16,6 @@ android {
         versionName = "1.1"
     }
 
-    androidResources {
-        localeFilters += listOf("en", "es")
-    }
 
     buildTypes {
         debug {
